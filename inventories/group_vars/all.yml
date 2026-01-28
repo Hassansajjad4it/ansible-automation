@@ -1,0 +1,7 @@
+db_host: terraform-20260126200154783700000001.cx4ywq8kedub.us-west-2.rds.amazonaws.com
+db_port: 5432
+db_name: mydb
+db_admin_user: postgres
+db_admin_password: hassan4it
+app_db_user: app_user
+app_db_password: app123

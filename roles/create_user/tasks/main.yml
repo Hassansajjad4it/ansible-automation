@@ -1,0 +1,10 @@
+---
+- name: Create application user
+  community.postgresql.postgresql_user:
+    name: "{{ app_db_user }}"
+    password: "{{ app_db_password }}"
+    login_user: "{{ db_admin_user }}"
+    login_password: "{{ db_admin_password }}"
+    login_host: "{{ db_host }}"
+    port: "{{ db_port }}"
+    state: present

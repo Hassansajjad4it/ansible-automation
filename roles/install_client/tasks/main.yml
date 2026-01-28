@@ -1,0 +1,9 @@
+---
+- name: Install PostgreSQL client and psycopg2
+  apt:
+    name:
+      - postgresql-client
+      - python3-psycopg2
+    state: present
+    update_cache: yes
+  become: yes

@@ -1,0 +1,12 @@
+---
+- name: PostgreSQL automation on RDS
+  hosts: app
+  vars_files:
+    - ../group_vars/all.yml
+  become: yes
+
+  roles:
+    - install_client
+    - create_db
+    - create_user
+    - grant_privileges

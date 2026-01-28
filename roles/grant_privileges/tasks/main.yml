@@ -1,0 +1,11 @@
+---
+- name: Grant all privileges on database to app user
+  community.postgresql.postgresql_privs:
+    db: "{{ db_name }}"
+    roles: "{{ app_db_user }}"
+    type: database
+    privs: ALL
+    login_user: "{{ db_admin_user }}"
+    login_password: "{{ db_admin_password }}"
+    login_host: "{{ db_host }}"
+    port: "{{ db_port }}"
